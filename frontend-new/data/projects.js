@@ -1,3 +1,5 @@
+import { title } from "framer-motion/client";
+
 export const personalProjects = [
   {
     href: "https://tejas-personal-ai.vercel.app",
@@ -39,13 +41,22 @@ export const personalProjects = [
     tech: ["React", "Vite", "Tailwind CSS"],
   },
   {
+    href: "https://task-manager-ochre-three.vercel.app/",
+    imageSrc: "/projects/TaskManager.png",
+    imageAlt: "Task Manager home page preview",
+    title: "Task Manager",
+    description:
+      "A full-stack task management application with user authentication, task CRUD operations, search and filtering, and completion tracking, built with Flask, PostgreSQL and React.",
+    tech: ["React", "Flask", "PostgreSQL"],
+  },
+  {
     href: "https://shopper-shopping-website-frontend.vercel.app",
     imageSrc: "/projects/ShopperImg.png",
     imageAlt: "Shopper e-commerce store preview",
     title: "Shopper",
     description:
       "An end to end e-commerce experience with product browsing, a cart system and integrated Cashfree payments, built to practice real production commerce flows.",
-    tech: ["React", "Node.js", "Express", "MongoDB", "Cashfree"],
+    tech: ["React", "Node.js", "Express", "MongoDB"],
   },
   {
     href: "https://snip-vault-one.vercel.app",
