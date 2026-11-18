@@ -14,7 +14,7 @@ export const siteConfig = {
     },
     profileIntro: "Hi, I'm Tejas Birla.",
     profileBody:
-      "I'm a passionate developer focused on building impactful full-stack applications using the MERN stack. I love crafting clean, efficient, and scalable code that brings ideas to life. Currently, I'm pursuing my Bachelor of Computer Applications (BCA) and continuously improving my problem-solving skills.",
+      "I'm a full-stack developer with a background in Computer Applications, working primarily with the MERN stack, Next.js, and Python. My experience spans frontend development, backend APIs, and database systems, from building complete web applications to working on production-level software. I'm currently exploring Machine Learning, Generative AI, and LLMs, with the goal of combining my software development background with AI Engineering.",
     focus: "MERN, Next.js, and Python",
     blogPrompt: "",
   },
