@@ -50,6 +50,15 @@ export const personalProjects = [
     tech: ["React", "Flask", "PostgreSQL"],
   },
   {
+    href: "https://frontend-plum-alpha-11.vercel.app",
+    imageSrc: "/projects/moving-tic-tac-toe.png",
+    imageAlt: "Moving Tic-Tac-Toe game preview",
+    title: "Moving Tic-Tac-Toe",
+    description:
+      "A real-time multiplayer Tic-Tac-Toe game featuring moving markers, room-based matchmaking, win detection, and threefold repetition draw detection.",
+    tech: ["React", "Node.js", "Express", "Socket.IO"],
+  },
+  {
     href: "https://shopper-shopping-website-frontend.vercel.app",
     imageSrc: "/projects/ShopperImg.png",
     imageAlt: "Shopper e-commerce store preview",
